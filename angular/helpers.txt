@@ -1,0 +1,9 @@
+Me quede: termine el 12
+
+npm create vite@latest
+-- colocamos nombre del proyecto
+-- vanilla -> que no sigue a ningún framework o libería
+
+
+Repositorio:
+https://gist.github.com/Klerith/4816679624c1cb528f8e05d902fd7cff
