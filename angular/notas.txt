@@ -1,0 +1,34 @@
+#################################################################
+| # 
+| nmp create vite@latest
+| # Descargar angular
+| npm install -g @angular/cli
+| # Crear proyecto angular
+| ng new bases
+| #	inicializar proyecto angular
+| ng serve -o
+
+
+## Atajos
+# seleccionar palabra + F2 -> cambia nombre en todas las variables
+##	EXTENSIONES PARA VS CODE
+#	Angular Language Service
+#	Angular Snippets
+#	Angular Schematics
+#	Angular 2 inline
+#	Auto close tag
+#	Auto import
+#	Auto rename tag
+#	Error Lens
+#	Paste Json as code
+#	TypeScript Importer
+#	EditorConfig
+#	Better Comments
+#	Tailwind CSS IntelliSense
+#	Angular HTML Syntax
+
+
+##	ATAJOS TECLADO PARA "VS CODE"
+#	
+#	SHIFT + ALT + FLECHA ABAJO
+#	SHIFT + ALT + F
