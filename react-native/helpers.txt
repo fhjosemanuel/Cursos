@@ -1,0 +1,30 @@
+Framework EXPO
+
+Instalaciones recomendadas: https://gist.github.com/Klerith/f2eea5447f2dc7e90b81ec639a975f96
+
+npm create vite@latest hola-mundo -- --template react-ts
+
+Móvil
+npx create-expo-app@latest --template
+npx expo start
+
+Desplegar,
+
+appsetting tiene JWT, hay que añadirlo en PROD y ajustar llave
+
+React JS / TypeScript
+## Crear proyecto
+>> npm create vite -- crea un proyecto apartir de una plantilla.
+React
+TypeScript + SWC
+
+## Helpers Tag
+>> rafc -- crea un componente react "reactArrowFunctionComponent"
+## Install TailwindCSS
+>> npm install -D tailwindcss postcss autoprefixer npx tailwindcss init -p
+
+## Peticiones HTTP
+>> npm i axios
+
+## Formulario
+>> npm install react-hook-form
