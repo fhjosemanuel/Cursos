@@ -1,0 +1,9 @@
+npm create vite@latest hola-mundo -- --template react-ts
+
+Móvil
+npx create-expo-app@latest --template
+npx expo start
+
+Desplegar,
+
+appsetting tiene JWT, hay que añadirlo en PROD y ajustar llave
